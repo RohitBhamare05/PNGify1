@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Parents Day</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f8e5ff, #c8f0ff);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      transition: background 0.5s ease;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 450px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .container:hover {
+      transform: scale(1.05);
+    }
+
+    .container img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .container img:hover {
+      transform: rotate(-3deg) scale(1.02);
+    }
+
+    h1 {
+      color: #6c4cc4;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .theme-toggle {
+      background: #6c4cc4;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .theme-toggle:hover {
+      background: #5633a6;
+    }
+
+    /* Dark Mode */
+    body.dark {
+      background: linear-gradient(135deg, #1f1f1f, #333);
+    }
+
+    body.dark .container {
+      background: #2a2a2a;
+      color: #ddd;
+    }
+
+    body.dark h1 {
+      color: #f8c471;
+    }
+
+    body.dark p {
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="Images/Img10.png" alt="Happy Parents Day Family">
+    <h1>Happy Parents Day</h1>
+    <p>Celebrating the love, care, and support of our wonderful parents. Thank you for everything!</p>
+    <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
